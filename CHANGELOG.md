@@ -13,6 +13,12 @@ there is no `latest`.
 
 ## [Unreleased]
 
+### Changed
+
+- Sync window tools, from the review of #168: descriptions say that `canSync` is about manual
+  syncs and that the project tool lists only windows defined directly on the AppProject; array
+  responses and application responses without a boolean `canSync` are rejected.
+
 ## [0.9.1-fork.1]
 
 First release under the `fork` naming. It carries the same code as `0.9.1-portal.2`; only the
