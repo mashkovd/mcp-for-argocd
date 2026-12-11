@@ -17,7 +17,9 @@ there is no `latest`.
 
 - Sync window tools, from the review of #168: descriptions say that `canSync` is about manual
   syncs and that the project tool lists only windows defined directly on the AppProject; array
-  responses and application responses without a boolean `canSync` are rejected.
+  responses and application responses without a boolean `canSync` are rejected; window fields
+  that are present but not lists are rejected too, and the description says that `canSync` is true
+  for a manual sync only when every active `deny` window has `manualSync` enabled.
 
 ## [0.9.1-fork.1]
 
